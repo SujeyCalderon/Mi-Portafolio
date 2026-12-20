@@ -1,0 +1,10 @@
+# Submódulos de referencia AURA (gestionados por .gitmodules del monorepo)
+examples/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc

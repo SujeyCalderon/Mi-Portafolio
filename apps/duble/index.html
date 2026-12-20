@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>duBlé | Boutique de Repostería Artesanal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+
+    <!-- ── NAV ── -->
+    <header class="navbar" id="navbar">
+        <div class="logo">du<span>Blé</span></div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Historia</a></li>
+                <li><a href="#menu">Colección</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+        <a href="catalogo.html" class="nav-cta">
+            <span class="nav-cta-dot"></span>
+            Ver Catálogo
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <!-- Mobile nav overlay -->
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Menú móvil">
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Historia</a>
+        <a href="#menu">Colección</a>
+        <a href="#contacto">Contacto</a>
+        <a href="catalogo.html" class="btn btn-primary">Ver Catálogo</a>
+    </nav>
+
+    <!-- ── HERO ── -->
+    <section id="inicio" class="hero">
+        <!-- Video wall de fondo — 3 videos lado a lado, sin sonido -->
+        <div class="hero-video-wall" aria-hidden="true">
+            <video class="hero-vid" autoplay muted loop playsinline preload="auto">
+                <source src="video/video-01.mp4" type="video/mp4">
+            </video>
+            <video class="hero-vid" autoplay muted loop playsinline preload="auto">
+                <source src="video/video-03.mp4" type="video/mp4">
+            </video>
+            <video class="hero-vid" autoplay muted loop playsinline preload="auto">
+                <source src="video/video-05.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <!-- Contenido principal -->
+        <div class="hero-content">
+            <span class="subtitle reveal">Recetas con alma</span>
+            <h1 class="reveal">Arte hecho <br><span class="highlight">Pastelería</span></h1>
+            <p class="reveal" style="color:#fff;font-family:'Montserrat',sans-serif;font-weight:400;font-size:1.08rem;">Cada creación es una pieza única diseñada para cautivar tus sentidos y celebrar tus momentos más dulces.</p>
+            <div class="hero-btns reveal">
+                <a href="catalogo.html" class="btn btn-primary">Explorar Catálogo</a>
+                <a href="#nosotros" class="btn btn-secondary">Nuestra Esencia</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── ABOUT ── -->
+    <section id="nosotros" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-info reveal">
+                    <span class="tag">Desde 2015</span>
+                    <h2>Pasión por lo <i>Artesanal</i></h2>
+                    <p>En el corazón de nuestra cocina, la harina y el azúcar se transforman en sueños. No solo horneamos, creamos memorias que se deshacen en la boca.</p>
+                    <ul class="features">
+                        <li><span>✦</span> Ingredientes 100% Orgánicos</li>
+                        <li><span>✦</span> Diseño Personalizado</li>
+                        <li><span>✦</span> Amor en cada detalle</li>
+                    </ul>
+                </div>
+                <div class="about-visual reveal">
+                    <div class="visual-card">
+                        <div class="abstract-shape"></div>
+                        <p class="quote">"La repostería es el lenguaje del amor."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── VIDEO STRIP ── -->
+    <div class="video-strip" aria-hidden="true">
+        <video autoplay muted loop playsinline preload="auto">
+            <source src="video/video-02.mp4" type="video/mp4">
+        </video>
+        <video autoplay muted loop playsinline preload="auto">
+            <source src="video/video-04.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <!-- ── MENU ── -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="subtitle">Nuestra Selección</span>
+                <h2>Colección</h2>
+            </div>
+
+            <!-- Productos destacados con imágenes reales -->
+            <div class="menu-grid">
+                <div class="menu-item reveal">
+                    <div class="item-image-wrapper">
+                        <img src="img/tarta-vasca.jpeg" alt="Tarta Vasca" class="item-img-real">
+                    </div>
+                    <div class="item-info">
+                        <h3>Tarta Vasca</h3>
+                        <p>Cremosa y horneada al punto perfecto, con base especiada y textura suave irresistible.</p>
+                        <div class="item-footer">
+                            <span class="price">$75.00</span>
+                            <a href="catalogo.html" class="add-btn" title="Ir al catálogo">+</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item reveal">
+                    <div class="item-image-wrapper">
+                        <img src="img/rol-canela.jpeg" alt="Rol de Canela con Mascarpone" class="item-img-real">
+                    </div>
+                    <div class="item-info">
+                        <h3>Rol de Canela con Mascarpone</h3>
+                        <p>Masa esponjosa con canela y glaseado artesanal de mascarpone. Precio por pieza.</p>
+                        <div class="item-footer">
+                            <span class="price">$65.00</span>
+                            <a href="catalogo.html" class="add-btn" title="Ir al catálogo">+</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item reveal">
+                    <div class="item-image-wrapper">
+                        <img src="img/cheesecake-chocolate.jpeg" alt="Cheesecake Triple Chocolate" class="item-img-real">
+                    </div>
+                    <div class="item-info">
+                        <h3>Cheesecake Triple Chocolate</h3>
+                        <p>Tres capas de chocolate para los verdaderos amantes del cacao intenso.</p>
+                        <div class="item-footer">
+                            <span class="price">$95.00</span>
+                            <a href="catalogo.html" class="add-btn" title="Ir al catálogo">+</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item reveal">
+                    <div class="item-image-wrapper">
+                        <img src="img/pastel-tres-leches.jpeg" alt="Pastel de 3 Leches" class="item-img-real">
+                    </div>
+                    <div class="item-info">
+                        <h3>Pastel de 3 Leches</h3>
+                        <p>Bizcocho empapado en tres leches, sabor dulce de leche. Rinde 18–20 porciones.</p>
+                        <div class="item-footer">
+                            <span class="price">$760.00</span>
+                            <a href="catalogo.html" class="add-btn" title="Ir al catálogo">+</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Carrusel de galería — imágenes en desplazamiento continuo -->
+            <div class="carousel-wrapper reveal">
+                <div class="carousel-track">
+                    <div class="carousel-item"><img src="img/carousel-01.jpeg" alt="duBlé galería" loading="lazy"></div>
+                    <div class="carousel-item"><img src="img/carousel-02.jpeg" alt="duBlé galería" loading="lazy"></div>
+                    <div class="carousel-item"><img src="img/carousel-03.jpeg" alt="duBlé galería" loading="lazy"></div>
+                    <div class="carousel-item"><img src="img/carousel-04.jpeg" alt="duBlé galería" loading="lazy"></div>
+                    <div class="carousel-item"><img src="img/carousel-05.jpeg" alt="duBlé galería" loading="lazy"></div>
+                    <div class="carousel-item"><img src="img/carousel-06.jpeg" alt="duBlé galería" loading="lazy"></div>
+                    <div class="carousel-item"><img src="img/carousel-07.jpeg" alt="duBlé galería" loading="lazy"></div>
+                    <div class="carousel-item"><img src="img/carousel-08.jpeg" alt="duBlé galería" loading="lazy"></div>
+                    <div class="carousel-item"><img src="img/carousel-09.jpeg" alt="duBlé galería" loading="lazy"></div>
+                    <div class="carousel-item"><img src="img/carousel-10.jpeg" alt="duBlé galería" loading="lazy"></div>
+                    <div class="carousel-item"><img src="img/carousel-11.jpeg" alt="duBlé galería" loading="lazy"></div>
+                    <div class="carousel-item"><img src="img/carousel-12.jpeg" alt="duBlé galería" loading="lazy"></div>
+                    <!-- Duplicado para loop infinito continuo -->
+                    <div class="carousel-item"><img src="img/carousel-01.jpeg" alt="duBlé galería" loading="lazy"></div>
+                    <div class="carousel-item"><img src="img/carousel-02.jpeg" alt="duBlé galería" loading="lazy"></div>
+                    <div class="carousel-item"><img src="img/carousel-03.jpeg" alt="duBlé galería" loading="lazy"></div>
+                    <div class="carousel-item"><img src="img/carousel-04.jpeg" alt="duBlé galería" loading="lazy"></div>
+                    <div class="carousel-item"><img src="img/carousel-05.jpeg" alt="duBlé galería" loading="lazy"></div>
+                    <div class="carousel-item"><img src="img/carousel-06.jpeg" alt="duBlé galería" loading="lazy"></div>
+                    <div class="carousel-item"><img src="img/carousel-07.jpeg" alt="duBlé galería" loading="lazy"></div>
+                    <div class="carousel-item"><img src="img/carousel-08.jpeg" alt="duBlé galería" loading="lazy"></div>
+                    <div class="carousel-item"><img src="img/carousel-09.jpeg" alt="duBlé galería" loading="lazy"></div>
+                    <div class="carousel-item"><img src="img/carousel-10.jpeg" alt="duBlé galería" loading="lazy"></div>
+                    <div class="carousel-item"><img src="img/carousel-11.jpeg" alt="duBlé galería" loading="lazy"></div>
+                    <div class="carousel-item"><img src="img/carousel-12.jpeg" alt="duBlé galería" loading="lazy"></div>
+                </div>
+            </div>
+
+            <div class="section-cta reveal">
+                <a href="catalogo.html" class="btn btn-primary">Ver Catálogo Completo →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── FOOTER ── -->
+    <footer id="contacto">
+        <div class="footer-content reveal">
+            <div class="logo">du<span>Blé</span></div>
+            <p>Donde cada bocado cuenta una historia dulce.</p>
+            <div class="contact-data">
+                <div><span>📍</span> Calle de las Flores 123</div>
+                <div><span>📞</span> +52 960 115 2049</div>
+            </div>
+            <div class="social-icons">
+                <a href="https://www.instagram.com/duble.reposteria?igsh=MTB1czZwZmUyYnd0" target="_blank" rel="noopener">Ig</a>
+                <a href="https://www.facebook.com/share/1acQe1BuTe/" target="_blank" rel="noopener">Fb</a>
+            </div>
+            <div class="bottom-bar">
+                &copy; 2026 duBlé Pastelería Artesanal. Crafted with Love.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        /* Desincroniza los videos del hero para efecto más dinámico */
+        document.querySelectorAll('.hero-vid').forEach((v, i) => {
+            v.addEventListener('loadedmetadata', () => {
+                if (v.duration) v.currentTime = (v.duration / 3) * i;
+            });
+        });
+    </script>
+    <div id="portfolio-back-bar" style="position:fixed;bottom:18px;left:50%;transform:translateX(-50%);z-index:9999;display:inline-flex;align-items:center;gap:6px;padding:6px 8px;background:rgba(43,31,39,0.92);border:2px solid #ff4f8b;border-radius:999px;box-shadow:0 10px 28px rgba(0,0,0,0.35);backdrop-filter:blur(10px);font-family:sans-serif;font-size:12px;font-weight:600;white-space:nowrap;">
+        <a href="../../index.html#proyectos" style="display:inline-flex;align-items:center;gap:5px;padding:6px 12px;border-radius:999px;background:#fff5df;color:#2b1f27;text-decoration:none;">
+            ← Portafolio
+        </a>
+        <a href="https://github.com/eduartrob/duBLE" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:5px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,0.12);color:#fff;text-decoration:none;">
+            Web &lt;/&gt;
+        </a>
+        <a href="https://github.com/SujeyCalderon/app-transaccional" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:5px;padding:6px 12px;border-radius:999px;background:#ff4f8b;color:#fff;text-decoration:none;">
+            API Backend ↗
+        </a>
+    </div>
+</body>
+</html>
