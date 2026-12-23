@@ -41,8 +41,8 @@ const CONTACT_EMAIL = 'calderonmartinezsujey@gmail.com';
 // Pega tu URL de Formspree (ej. https://formspree.io/f/XXXX) o usa Web3Forms
 // (https://api.web3forms.com/submit + WEB3FORMS_ACCESS_KEY) para recibir
 // mensajes directo sin abrir Gmail.
-const CONTACT_FORM_ENDPOINT = '';
-const WEB3FORMS_ACCESS_KEY = '';
+const CONTACT_FORM_ENDPOINT = 'https://api.web3forms.com/submit';
+const WEB3FORMS_ACCESS_KEY = '325a2677-0dc8-4171-9f9d-0c378a757e06';
 
 function copyEmail() {
     const onSuccess = () => {
@@ -559,6 +559,7 @@ function initContactModal() {
             const payload = { name, email, subject, message };
             if (WEB3FORMS_ACCESS_KEY) {
                 payload.access_key = WEB3FORMS_ACCESS_KEY;
+                payload.from_name = 'Portafolio SUJEY.EXE';
             }
 
             if (submitBtn) {
@@ -603,8 +604,9 @@ function initContactModal() {
             `&su=${encodeURIComponent(subject)}` +
             `&body=${encodeURIComponent(fullBody)}`;
 
-        const opened = window.open(gmailUrl, '_blank', 'noopener,noreferrer');
+        const opened = window.open(gmailUrl, '_blank');
         if (opened) {
+            opened.opener = null;
             setContactStatus('Listo: abrimos Gmail en otra pestaña con tu mensaje escrito. Solo dale a Enviar ♥', 'success');
             addXP(20, 'Mensaje listo en Gmail!');
             spawnBurst(window.innerWidth * 0.5, window.innerHeight * 0.42, 18);
